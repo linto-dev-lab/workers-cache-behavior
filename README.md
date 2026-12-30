@@ -57,11 +57,19 @@ Raw output: [`results/run-1`](results/run-1), [`results/run-2`](results/run-2). 
 | I. Not found | 10 of 10 pages still returned 404 one second after they were published |
 | J. Same region (run 2) | dave got carol's page in 20 of 20 pages. The same page requested from here afterwards was not in the cache in 20 of 20 |
 
-- Run 1 of part G is not used: the control failed. Right after the first deployment some responses were `BYPASS`, so pages were not stored yet. One attempt before it stopped with an error, see `results/run-1/G.failed-1.txt`.
+- Run 1 of part G is not used: the control failed. Right after the first deployment some responses were `BYPASS`, so pages were not stored yet. The documentation [describes this](https://developers.cloudflare.com/workers/cache/debugging/): until a deployment reaches every location, some responses are returned but not stored. One attempt before it stopped with an error, see `results/run-1/G.failed-1.txt`.
 - The documentation says that a later request from any data center can be served from the upper tier. Within about 5 seconds, between Japan and four other regions, this was not observed. It does not show that it never happens.
 - Part B did not reproduce sharing of simultaneous responses for `no-cache` or `max-age=0`. The documentation says requests are collapsed per data center, and one pattern of timing was tested here.
 
-All five Workers were deleted after run 2.
+## Run 3: the rules together (added after run 2)
+
+`src/final.js` combines them: a gateway with caching off that removes tracking parameters, pages that all visitors share with `Cloudflare-CDN-Cache-Control: public, max-age=3600` and a tag, and `no-store` for every page that says nothing. Raw output: [`results/run-3/K.json`](results/run-3/K.json).
+
+- A page that says nothing: bob got alice's page in 20 of 20 pages without the last rule, 0 of 20 with it.
+- Item page, 5 pages: a link with another `utm_source` was a `HIT`. One second after a price change the old price was still sent. One second after a purge by tag the new price was sent. The browser received `Cache-Control: no-cache` only; the CDN header and the tag were removed.
+- The same Worker under `wrangler dev` (4.173.1) on one computer: bob got bob's page and there was no `Cf-Cache-Status` header. The problem does not show up there.
+
+All Workers were deleted after the runs.
 
 ## Limits
 

@@ -1,0 +1,1004 @@
+{
+ "at": "2026-12-30T01:15:54.299Z",
+ "unsafe": [
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "d5b12a4d-2926-4d4f-86c8-67dcb9cdfebf",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "d5b12a4d-2926-4d4f-86c8-67dcb9cdfebf",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "38fb3f4e-7e33-4d93-b056-bf9b48dd4e14",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "38fb3f4e-7e33-4d93-b056-bf9b48dd4e14",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "86091e64-3a6e-4d3a-ab84-0db4b7e719b0",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "86091e64-3a6e-4d3a-ab84-0db4b7e719b0",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "f07b6850-505a-42fa-b5c1-4f22850dae5a",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "f07b6850-505a-42fa-b5c1-4f22850dae5a",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "08860c96-dfb6-4dc8-9fe5-eb42c8be2d30",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "08860c96-dfb6-4dc8-9fe5-eb42c8be2d30",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "73c9410c-96d0-46ba-99a2-197742207191",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "73c9410c-96d0-46ba-99a2-197742207191",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "f2cab22f-c546-4e71-98f8-48855aab7a9c",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "f2cab22f-c546-4e71-98f8-48855aab7a9c",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "25777a61-5d8c-42b2-938d-1dc9c7e2244a",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "25777a61-5d8c-42b2-938d-1dc9c7e2244a",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "d8128209-982c-425b-a7a4-255177357f53",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "d8128209-982c-425b-a7a4-255177357f53",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "43817afb-1bc1-407c-9853-fd3e444f909b",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "43817afb-1bc1-407c-9853-fd3e444f909b",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "76846ea3-c0cb-45f1-98e1-189f7fca7643",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "76846ea3-c0cb-45f1-98e1-189f7fca7643",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "044f9054-015f-4e11-9423-4da6c0214f8a",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "044f9054-015f-4e11-9423-4da6c0214f8a",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "f4395583-af29-4bdb-9425-b0e61c4ea46a",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "f4395583-af29-4bdb-9425-b0e61c4ea46a",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "ff475478-50e8-4096-bd79-cad963d6b76e",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "ff475478-50e8-4096-bd79-cad963d6b76e",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "047ad10e-fb17-4695-8143-cb030e16700f",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "047ad10e-fb17-4695-8143-cb030e16700f",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "2f091f12-9139-44dd-a366-8bc2fb2f4a20",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "2f091f12-9139-44dd-a366-8bc2fb2f4a20",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "5d1be535-2719-4632-b277-dc36ec929839",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "5d1be535-2719-4632-b277-dc36ec929839",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "44e1b068-a0dd-461f-be08-0d4beb5a251c",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "44e1b068-a0dd-461f-be08-0d4beb5a251c",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "7b3216ab-fa4b-4c33-90fc-725103e5ebbc",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "7b3216ab-fa4b-4c33-90fc-725103e5ebbc",
+    "name": "alice"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "MISS",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "2d08c987-29a5-4485-9f25-1e36ca95c79f",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "HIT",
+    "cc": null,
+    "cdn": null,
+    "tag": null,
+    "run": "2d08c987-29a5-4485-9f25-1e36ca95c79f",
+    "name": "alice"
+   }
+  }
+ ],
+ "safe": [
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "cb168563-2c44-4005-a826-4ea47dbe2436",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "82417b13-0c95-4258-a73f-368f600b45c0",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "b7fc9b08-5f2a-43ba-878b-0db39a69dc64",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "ca22ae3d-1b96-4668-978d-bf99016d57aa",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "6451ff0f-1323-4f2e-a628-28b2cd72c1ee",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "6086a5ba-64b8-4392-9478-49409dfddb2a",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "16493389-8ea5-4605-988b-b957bd35b9ce",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "fa694095-c94d-4064-b0fc-ec4db553def4",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "9f41442b-ad8e-4412-8cf2-f060198ff59f",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "dc4e15e8-c599-455b-9be1-fa2dc4d367a8",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "ce95a241-c675-41dd-84a8-2ed131a9ebb7",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "33f124d9-6809-4d97-8194-9d4f4b74e1d4",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "523aa80c-a632-46d4-adae-089650e4f49b",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "eef6d6ed-6a45-4fc5-9f0b-36787c2028d7",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "9d7a8c9c-29a8-4446-a9c1-94ab19c42a08",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "7ba9820a-fa38-43b3-b8a4-839033f515ad",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "28030fcb-ba11-4123-8372-9355efb71a8b",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "afcd477d-7271-4b4e-b73e-da801bdc8531",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "6afd0608-344e-48ec-9193-4dd7039812f6",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "d402051b-9044-4062-b3a8-e4d3f7c986c9",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "0aaaba68-ce3a-4cce-966e-6f2868cb5d11",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "5f0bbef3-0a66-4b71-b5a6-60f9ffcc86bf",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "3aeafb23-b039-47be-9ed3-be447fbdafaf",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "3b7c2d3e-dc83-4457-8ce5-3c2069a8e471",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "2398f2f9-eeb7-44a4-a5ad-e07b99eca996",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "dc8dae60-0a04-499a-aae7-2b5f665f8c87",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "d60a5be2-4640-4ef8-8bc7-e220e5f8e505",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "bcbd7c7e-299c-4a95-aee1-cbb3d42bd4d2",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "cf7fb9ad-0421-4ec1-b8cb-9b6dd7e276fc",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "67044ecd-bfaa-4bc6-970b-45367765ca88",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "eab5b88c-f05e-4a97-a68d-34523b204244",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "806aa6bd-f82b-4c97-b8c6-da09fd96790c",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "42b3bf5a-2f6a-4722-b610-e66a426915fb",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "01cc6e4f-54e5-4421-8e7c-c4b5079e272c",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "134a06b8-cccf-4b8f-9397-a6b9f5693887",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "fb8debd0-4948-4dea-bbe7-55ebdcf87a94",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "10cc4b0b-d350-4f42-baf6-673dd52f9ae1",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "986187c9-6591-43e8-9887-624e6aad6bc7",
+    "name": "bob"
+   }
+  },
+  {
+   "a": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "cd8a75df-1d7d-4a8e-82f3-c393f3a59e03",
+    "name": "alice"
+   },
+   "b": {
+    "http": 200,
+    "status": "BYPASS",
+    "cc": "no-store",
+    "cdn": null,
+    "tag": null,
+    "run": "2cfc6499-d20d-4f02-a50c-128dfb42788d",
+    "name": "bob"
+   }
+  }
+ ],
+ "item": [
+  {
+   "first": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "f9974f35-9474-485f-b2c9-282fa88d5f34",
+    "price": 1200
+   },
+   "second": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "f9974f35-9474-485f-b2c9-282fa88d5f34",
+    "price": 1200
+   },
+   "beforePurge": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "f9974f35-9474-485f-b2c9-282fa88d5f34",
+    "price": 1200
+   },
+   "purge": "{\"success\":true,\"errors\":[]}",
+   "afterPurge": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "02130f47-7db8-4a75-a08e-2e9531fd848c",
+    "price": 1500
+   }
+  },
+  {
+   "first": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "1aecf955-8edc-4c83-afdb-dd607ee521de",
+    "price": 1200
+   },
+   "second": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "1aecf955-8edc-4c83-afdb-dd607ee521de",
+    "price": 1200
+   },
+   "beforePurge": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "1aecf955-8edc-4c83-afdb-dd607ee521de",
+    "price": 1200
+   },
+   "purge": "{\"success\":true,\"errors\":[]}",
+   "afterPurge": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "adca29b4-d7af-4c6f-8ecd-701d4fc049be",
+    "price": 1500
+   }
+  },
+  {
+   "first": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "31229c45-ed7d-4204-abbb-f00acf0e40e4",
+    "price": 1200
+   },
+   "second": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "31229c45-ed7d-4204-abbb-f00acf0e40e4",
+    "price": 1200
+   },
+   "beforePurge": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "31229c45-ed7d-4204-abbb-f00acf0e40e4",
+    "price": 1200
+   },
+   "purge": "{\"success\":true,\"errors\":[]}",
+   "afterPurge": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "45815a40-8b80-4128-976f-fc1f66906692",
+    "price": 1500
+   }
+  },
+  {
+   "first": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "ac0affdc-3847-4566-becb-34c15604249a",
+    "price": 1200
+   },
+   "second": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "ac0affdc-3847-4566-becb-34c15604249a",
+    "price": 1200
+   },
+   "beforePurge": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "ac0affdc-3847-4566-becb-34c15604249a",
+    "price": 1200
+   },
+   "purge": "{\"success\":true,\"errors\":[]}",
+   "afterPurge": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "1a9d250e-2679-487b-bdaa-2c9f8554e780",
+    "price": 1500
+   }
+  },
+  {
+   "first": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "614371ba-006c-4135-b052-b8769067adba",
+    "price": 1200
+   },
+   "second": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "614371ba-006c-4135-b052-b8769067adba",
+    "price": 1200
+   },
+   "beforePurge": {
+    "http": 200,
+    "status": "HIT",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "614371ba-006c-4135-b052-b8769067adba",
+    "price": 1200
+   },
+   "purge": "{\"success\":true,\"errors\":[]}",
+   "afterPurge": {
+    "http": 200,
+    "status": "MISS",
+    "cc": "no-cache",
+    "cdn": null,
+    "tag": null,
+    "run": "5c3ee094-92d9-406f-966b-d7014f0650a0",
+    "price": 1500
+   }
+  }
+ ]
+}
