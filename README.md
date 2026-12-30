@@ -40,6 +40,29 @@ Run 1 left two gaps.
 - G: only 4 of 10 (default) and 7 of 10 (cross) pages were served from the cache even before the second deployment, one second after they were first opened. So the comparison in run 1 has no valid control. Run 2 waits 30 seconds after each deployment. It counts only if at least 9 of 10 pages hit before the second deployment.
 - H: no region received alice's page, although the documentation describes an upper tier shared by all data centers. Run 1 did not show that the cache works for the probes. Part J opens a page twice from the same region (carol, then dave), then once from here (bob), 5 pages for each of four regions.
 
+## Results (2026-12-30, Japan time)
+
+Raw output: [`results/run-1`](results/run-1), [`results/run-2`](results/run-2). Apart from the probes, every recorded location was NRT.
+
+| Part | Result |
+| --- | --- |
+| A. Next person | bob got alice's page in 20 of 20 pages with no header, and in 20 of 20 with `public, max-age=60`. 0 of 20 with `private`, `no-store`, `no-cache`, `Vary: Cookie` and `Set-Cookie`. The visitor without a cookie got the same results as bob |
+| B. Same moment | 20 of 20 with `public, max-age=60` (positive control). 0 of 20 with `no-cache`, `max-age=0`, `private` and `no-store` |
+| C. Authorization header | 0 of 20 with no header. 20 of 20 with `public, max-age=60` |
+| D. Gateway with `ctx.props` | 0 wrong names in 200 requests. The inner entrypoint ran twice per page, once per person |
+| E. Price change | `max-age=60` alone: the old price was still sent 53.8 to 54.1 seconds after the change (the page had been stored about 6 seconds before it). With a purge by tag: last old price 0.09 to 0.23 seconds after the change, first new price 0.26 to 0.41 seconds |
+| F. Tracking parameters | 200 requests: 200 runs without the gateway, 1 run with it |
+| G. Deployment (run 2) | Default: 10 of 10 pages hit before the deployment, 0 of 10 after it. `cross_version_cache`: 10 of 10 before, 10 of 10 after |
+| H. Other regions | 0 of 10 in each of ATL, DFW, AMS and MEL, with no header and with `private` |
+| I. Not found | 10 of 10 pages still returned 404 one second after they were published |
+| J. Same region (run 2) | dave got carol's page in 20 of 20 pages. The same page requested from here afterwards was not in the cache in 20 of 20 |
+
+- Run 1 of part G is not used: the control failed. Right after the first deployment some responses were `BYPASS`, so pages were not stored yet. One attempt before it stopped with an error, see `results/run-1/G.failed-1.txt`.
+- The documentation says that a later request from any data center can be served from the upper tier. Within about 5 seconds, between Japan and four other regions, this was not observed. It does not show that it never happens.
+- Part B did not reproduce sharing of simultaneous responses for `no-cache` or `max-age=0`. The documentation says requests are collapsed per data center, and one pattern of timing was tested here.
+
+All five Workers were deleted after run 2.
+
 ## Limits
 
 One account, one day, one place for everything but part H. This says nothing about the zone cache of Cloudflare, which has its own defaults and does not store HTML by default.
@@ -53,4 +76,4 @@ npx wrangler deploy -c wrangler.probe.jsonc --var LAB_KEY:<random>
 SUB=<your workers.dev subdomain> LAB_KEY=<random> node measure.mjs A B C D E F H I
 ```
 
-Delete the three Workers afterwards.
+Part G deploys two more Workers: `SUB=<subdomain> WAIT=30000 OUT=results/run-2 node measure-deploy.mjs default` (and `cross`). Delete all five Workers afterwards.

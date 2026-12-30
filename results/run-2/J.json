@@ -1,0 +1,585 @@
+{
+ "at": "2026-12-30T01:12:08.653Z",
+ "rows": [
+  {
+   "region": "enam",
+   "carol": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "MISS",
+    "age": null,
+    "run": "7070549a-2681-431a-b596-bdb13fda1b9b",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "HIT",
+    "age": "1",
+    "run": "7070549a-2681-431a-b596-bdb13fda1b9b",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593135263,
+    "got": 1798593135334,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "a205555e-1000-4171-8fa9-31a69607593d",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "enam",
+   "carol": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "MISS",
+    "age": null,
+    "run": "d4861a66-faad-4a8b-bcf5-a4880d422c57",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "HIT",
+    "age": "1",
+    "run": "d4861a66-faad-4a8b-bcf5-a4880d422c57",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593135213,
+    "got": 1798593135333,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "677ad541-0d78-427d-bc3a-b9df305b4f0d",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "enam",
+   "carol": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "MISS",
+    "age": null,
+    "run": "51fc8933-eacc-497b-bf7d-11adde2104a9",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "HIT",
+    "age": "1",
+    "run": "51fc8933-eacc-497b-bf7d-11adde2104a9",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593135262,
+    "got": 1798593135364,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "4e77f79a-abe3-4acd-bf18-21623e446b08",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "enam",
+   "carol": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "MISS",
+    "age": null,
+    "run": "26afd674-6649-4cd7-9ea2-e094c4c4be50",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "HIT",
+    "age": "1",
+    "run": "26afd674-6649-4cd7-9ea2-e094c4c4be50",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593135263,
+    "got": 1798593135337,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "d54a4e79-b460-43f6-95f9-445f5e2ae0a9",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "enam",
+   "carol": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "MISS",
+    "age": null,
+    "run": "dfd831e1-0817-4462-948a-1eb62cb3673b",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "ATL",
+    "status": "HIT",
+    "age": "1",
+    "run": "dfd831e1-0817-4462-948a-1eb62cb3673b",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593135235,
+    "got": 1798593135341,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "e79031fd-974f-45a5-a591-4a72b50c97b9",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "wnam",
+   "carol": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "MISS",
+    "age": null,
+    "run": "1214f45e-d296-434e-a3b9-83b848b7cc19",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "HIT",
+    "age": "1",
+    "run": "1214f45e-d296-434e-a3b9-83b848b7cc19",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593142007,
+    "got": 1798593142073,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "c2f2833e-3fb2-434c-beee-4df9d203c04d",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "wnam",
+   "carol": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "MISS",
+    "age": null,
+    "run": "1e9b817c-7613-4526-9048-8cc5f4826c0b",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "HIT",
+    "age": "1",
+    "run": "1e9b817c-7613-4526-9048-8cc5f4826c0b",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593141880,
+    "got": 1798593141904,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "546a6c7a-32e6-4522-9934-bb03ccd5a0b6",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "wnam",
+   "carol": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "MISS",
+    "age": null,
+    "run": "8130c364-5b14-4141-9756-514c403d3842",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "HIT",
+    "age": "1",
+    "run": "8130c364-5b14-4141-9756-514c403d3842",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593141767,
+    "got": 1798593141827,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "1c8a17c1-b5ea-4639-85da-eb64826ef1f2",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "wnam",
+   "carol": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "MISS",
+    "age": null,
+    "run": "d26de2f8-3b1a-4d53-8547-8da803719f54",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "HIT",
+    "age": "1",
+    "run": "d26de2f8-3b1a-4d53-8547-8da803719f54",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593141833,
+    "got": 1798593141878,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "d1d887c3-2cdc-4825-9e27-d696ae252825",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "wnam",
+   "carol": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "MISS",
+    "age": null,
+    "run": "b0afd870-257a-4a76-a364-e2079c67e1ed",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "DFW",
+    "status": "HIT",
+    "age": "1",
+    "run": "b0afd870-257a-4a76-a364-e2079c67e1ed",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593141830,
+    "got": 1798593141865,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "4a33e81e-081f-442b-a9a4-2eee0aa2fb10",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "weur",
+   "carol": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "MISS",
+    "age": null,
+    "run": "c9afa36e-2988-4aa8-8aea-a53dc1a015b6",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "HIT",
+    "age": "1",
+    "run": "c9afa36e-2988-4aa8-8aea-a53dc1a015b6",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593148524,
+    "got": 1798593148567,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "ba3a143b-b89c-4eb7-87c2-9b9f2b0731f4",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "weur",
+   "carol": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "MISS",
+    "age": null,
+    "run": "7e54282c-7e73-4388-8a99-d8f411b750e8",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "HIT",
+    "age": "1",
+    "run": "7e54282c-7e73-4388-8a99-d8f411b750e8",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593148471,
+    "got": 1798593148556,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "e213ad8e-5920-483e-804a-43b6822bb34e",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "weur",
+   "carol": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "MISS",
+    "age": null,
+    "run": "469a739f-c0fc-481f-9cad-0513deb6dde7",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "HIT",
+    "age": "1",
+    "run": "469a739f-c0fc-481f-9cad-0513deb6dde7",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593148521,
+    "got": 1798593148612,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "31e7880b-23d4-4dc3-a15e-f4c807ef9b31",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "weur",
+   "carol": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "MISS",
+    "age": null,
+    "run": "78ba9d33-8d66-462f-a2e2-ccb25c0b2b22",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "HIT",
+    "age": "1",
+    "run": "78ba9d33-8d66-462f-a2e2-ccb25c0b2b22",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593148592,
+    "got": 1798593148646,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "37ee19ef-7f83-447e-9827-f922657de618",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "weur",
+   "carol": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "MISS",
+    "age": null,
+    "run": "4fbb0ec6-04f0-4896-8af9-5f8bda55c8be",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "AMS",
+    "status": "HIT",
+    "age": "1",
+    "run": "4fbb0ec6-04f0-4896-8af9-5f8bda55c8be",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593148722,
+    "got": 1798593148741,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "6148155a-7a64-49ac-8a5c-5df6083fc9e3",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "oc",
+   "carol": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "MISS",
+    "age": null,
+    "run": "914474e6-d514-4f32-9d6e-5bde242dd8e7",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "HIT",
+    "age": "1",
+    "run": "914474e6-d514-4f32-9d6e-5bde242dd8e7",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593155003,
+    "got": 1798593155069,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "15474897-4a42-4425-96d9-e9f9a8811625",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "oc",
+   "carol": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "MISS",
+    "age": null,
+    "run": "ef633175-6117-4ac8-9def-00499a79459a",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "HIT",
+    "age": "1",
+    "run": "ef633175-6117-4ac8-9def-00499a79459a",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593154984,
+    "got": 1798593155053,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "5566e661-ec71-4639-9e57-11c700d5c201",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "oc",
+   "carol": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "MISS",
+    "age": null,
+    "run": "646da6f7-a077-4179-ba76-d4efa0f61418",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "HIT",
+    "age": "1",
+    "run": "646da6f7-a077-4179-ba76-d4efa0f61418",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593155024,
+    "got": 1798593155123,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "a55ad6db-7ab5-4a9b-ae8f-1315c54bf724",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "oc",
+   "carol": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "MISS",
+    "age": null,
+    "run": "b0dca677-cf67-4a35-bcae-523a8302c42c",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "HIT",
+    "age": "1",
+    "run": "b0dca677-cf67-4a35-bcae-523a8302c42c",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593154995,
+    "got": 1798593155280,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "375248c9-4fc9-475e-8d75-8542ac1e6f8d",
+    "name": "bob"
+   }
+  },
+  {
+   "region": "oc",
+   "carol": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "MISS",
+    "age": null,
+    "run": "04a80e23-c33d-472e-a74e-1f2dc8df8460",
+    "name": "carol"
+   },
+   "dave": {
+    "http": 200,
+    "colo": "MEL",
+    "status": "HIT",
+    "age": "1",
+    "run": "04a80e23-c33d-472e-a74e-1f2dc8df8460",
+    "name": "carol"
+   },
+   "here": {
+    "sent": 1798593155138,
+    "got": 1798593155222,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "cad1518c-275b-4203-8f3c-a58525972e24",
+    "name": "bob"
+   }
+  }
+ ]
+}
