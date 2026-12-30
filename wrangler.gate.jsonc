@@ -1,0 +1,3 @@
+{ "name": "cache-lab-gate", "main": "src/gate.js", "compatibility_date": "2026-12-01", "workers_dev": true,
+  "cache": { "enabled": true },
+  "exports": { "default": { "type": "worker", "cache": { "enabled": false } }, "Page": { "type": "worker", "cache": { "enabled": true } } } }
