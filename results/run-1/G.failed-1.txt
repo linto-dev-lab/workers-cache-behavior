@@ -1,0 +1,1 @@
+Both modes stopped before any page was counted: right after the Workers were first created, some requests to the new workers.dev address returned an HTML error page or an empty body instead of the Worker's JSON. The part was repeated from new pages.

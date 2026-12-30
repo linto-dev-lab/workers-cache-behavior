@@ -1,0 +1,15 @@
+{
+ "at": "2026-12-30T01:08:55.014Z",
+ "rows": {
+  "shop": {
+   "requests": 200,
+   "runs": 200,
+   "errors": 0
+  },
+  "gate": {
+   "requests": 200,
+   "runs": 1,
+   "errors": 0
+  }
+ }
+}

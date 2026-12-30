@@ -34,6 +34,8 @@ export default {
     if (kind === "new") {
       return Date.now() < Number(key.split("-")[0]) ? reply({ page: "not found" }, 404) : reply({ page: "published" });
     }
+    // Used by part G only, to know which deployment answers.
+    if (kind === "build") return new Response(env.BUILD ?? "0", { headers: { "cache-control": "no-store" } });
     if (kind === "list") return reply({ page: "list" });
     return new Response("no page", { status: 404, headers: { "cache-control": "no-store" } });
   },

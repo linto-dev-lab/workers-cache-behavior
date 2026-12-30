@@ -89,6 +89,17 @@ const parts = {
       return { variant, first, bob };
     });
   },
+  // Added after run 1: does the cache sit in front of the probes at all, and does a page opened there reach us here?
+  async J() {
+    const ask = async (region, url, name) => { const r = await fetch(probe, { method: "POST", headers: { "x-lab-key": LAB_KEY }, body: JSON.stringify({ region, url, cookie: `user=${name}` }) }); const j = await r.json(); return { ...j, body: undefined, ...JSON.parse(j.body) }; };
+    const jobs = ["enam", "wnam", "weur", "oc"].flatMap((r) => range(5).map(() => r));
+    return pool(jobs, 5, async (region) => {
+      const url = `${shop}/account/none/${id()}`;
+      const carol = await ask(region, url, "carol"); await sleep(1000);
+      const dave = await ask(region, url, "dave"); await sleep(5000);
+      return { region, carol, dave, here: await get(url, cookie("bob")) };
+    });
+  },
   async I() {
     return pool(range(10), 10, async () => {
       const publish = Date.now() + 4000, url = `${shop}/new/none/${publish}-${id()}`;

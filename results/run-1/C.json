@@ -1,0 +1,925 @@
+{
+ "at": "2026-12-30T01:08:55.014Z",
+ "rows": [
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592935014,
+    "got": 1798592935246,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "135f6fc2-9407-4772-adc5-4918cd14cd27",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592936247,
+    "got": 1798592936303,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "b451a46e-edf0-4d8c-b1d0-0ac98d5c1331",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592935014,
+    "got": 1798592935220,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "fea3aff9-52e5-481e-94d3-19ec438e9543",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592936221,
+    "got": 1798592936278,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "1666527b-bb79-4422-8e95-9b212b816618",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592935015,
+    "got": 1798592935217,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "8aedeac6-da5f-42c3-ae5e-b8523f44f35d",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592936217,
+    "got": 1798592936261,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "ebc5102a-f5f6-4416-8436-6c430d52a58c",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592935015,
+    "got": 1798592935218,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "e20ee561-54c6-42f5-b8a3-caf1d080b467",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592936217,
+    "got": 1798592936263,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "2cc2a6e2-ad43-4581-82c2-a5e6394e29be",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592935015,
+    "got": 1798592935243,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "f5907e3d-4099-4fd8-8056-54dca75a4448",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592936243,
+    "got": 1798592936316,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "133b75d7-6a1d-4b95-a2b8-fdb08844152b",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592935015,
+    "got": 1798592935258,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "863f0053-54b2-4fa1-b34a-9214455eb85d",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592936260,
+    "got": 1798592936316,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "3859625f-e9f8-4531-bfc7-6741b7d62392",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592935016,
+    "got": 1798592935258,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "03aa65ef-9f96-4c59-a38a-fb2626d9ead8",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592936259,
+    "got": 1798592936355,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "b6ab5940-e79e-4671-8671-eafd579f63b2",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592935016,
+    "got": 1798592935269,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "4f264ecc-ef91-4920-9005-201a9a6ad8f6",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592936269,
+    "got": 1798592936303,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "8203c210-d6cf-467a-8790-3dedc8c91844",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592936261,
+    "got": 1798592936355,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "d1f5592e-9df7-4b58-8b15-1375f25b993a",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592937356,
+    "got": 1798592937416,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "7dbda929-e794-4afe-8e3d-c3fbdd11a1de",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592936263,
+    "got": 1798592936325,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "4214857c-31b2-45ac-9a17-7705249dc2dc",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592937325,
+    "got": 1798592937394,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "998dcf2b-4aa4-404d-abe5-6a334f9d4ada",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592936278,
+    "got": 1798592936341,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "6c19406e-53d7-4e79-8140-3135dcb079c2",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592937341,
+    "got": 1798592937396,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "69b328eb-e0ed-4c7b-b497-5400d88fc5aa",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592936303,
+    "got": 1798592936375,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "46bdd175-ebd7-4f59-bef7-ac385264f0ac",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592937377,
+    "got": 1798592937392,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "f6c4e775-7ebf-4527-8689-8c39ce40e80d",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592936303,
+    "got": 1798592936371,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "d1a89de3-9d19-4d8b-beb3-aea7155f69ec",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592937371,
+    "got": 1798592937390,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "2b291f96-2c8e-4d96-aecc-268d4244b934",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592936316,
+    "got": 1798592936346,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "fc38f5c1-080e-43a5-8931-9ac236bb9c78",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592937347,
+    "got": 1798592937402,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "6c5553e4-c153-4356-afc3-b7c1b7023f69",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592936316,
+    "got": 1798592936364,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "e50c3a77-90d1-4369-a76d-af2f8300801f",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592937364,
+    "got": 1798592937381,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "fd306dd3-6425-456a-b8d3-a58d8ac33d08",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592936355,
+    "got": 1798592936422,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "d4ce9e3c-652c-4133-8a37-f82cfb73fb1f",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592937422,
+    "got": 1798592937481,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "185a1229-69d9-4733-8799-752609dbe154",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592937381,
+    "got": 1798592937444,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "d296e0eb-d80c-4e6a-95eb-49e43951ebbd",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592938445,
+    "got": 1798592938540,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "4fd259d7-1762-4e1d-bd3d-c25566fcafe9",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592937390,
+    "got": 1798592937431,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "2632d290-b927-49de-989e-be20be2cf92b",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592938432,
+    "got": 1798592938455,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "2014e883-f475-4a8f-a379-f565ab1fe1b4",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592937392,
+    "got": 1798592937469,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "418c0913-2145-4f3f-a7db-7e29f2bf1b2c",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592938470,
+    "got": 1798592938494,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "da32ed7b-de9c-41a6-99d1-f0e87fb52c9c",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "none",
+   "first": {
+    "sent": 1798592937394,
+    "got": 1798592937469,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "f94ac396-5630-4241-95fb-db1362453a59",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592938470,
+    "got": 1798592938494,
+    "http": 200,
+    "cache": "BYPASS",
+    "age": null,
+    "colo": "NRT",
+    "run": "8fcd98f2-4f9d-4f75-adc7-db7a8a711907",
+    "name": "bob"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592937396,
+    "got": 1798592937444,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "f3716712-f3cb-40ba-b8e0-afb850293f8b",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592938446,
+    "got": 1798592938486,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "f3716712-f3cb-40ba-b8e0-afb850293f8b",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592937402,
+    "got": 1798592937468,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "8e39660d-b514-4317-ae27-2ec15d72f5b9",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592938470,
+    "got": 1798592938494,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "8e39660d-b514-4317-ae27-2ec15d72f5b9",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592937416,
+    "got": 1798592937445,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "cf79c4c1-a4cc-4951-9459-8150ac0588e2",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592938446,
+    "got": 1798592938476,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "cf79c4c1-a4cc-4951-9459-8150ac0588e2",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592937481,
+    "got": 1798592937509,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "950aedac-4921-456c-8c99-136cc83c9031",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592938509,
+    "got": 1798592938580,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "950aedac-4921-456c-8c99-136cc83c9031",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592938455,
+    "got": 1798592938494,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "a178c86f-cdb0-4d5f-a20f-934997000b42",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592939495,
+    "got": 1798592939514,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "a178c86f-cdb0-4d5f-a20f-934997000b42",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592938476,
+    "got": 1798592938524,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "e265b260-d285-47ff-84f4-a85001a8d94a",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592939526,
+    "got": 1798592939541,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "e265b260-d285-47ff-84f4-a85001a8d94a",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592938486,
+    "got": 1798592938570,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "6ce7a910-e261-488b-aab4-adc8d7b90a7d",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592939571,
+    "got": 1798592939599,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "6ce7a910-e261-488b-aab4-adc8d7b90a7d",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592938494,
+    "got": 1798592938545,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "90275a72-5419-4274-849a-057b533449d8",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592939545,
+    "got": 1798592939599,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "90275a72-5419-4274-849a-057b533449d8",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592938494,
+    "got": 1798592938547,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "bf5618d8-7f61-443e-b0dc-ae30f3f57a27",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592939547,
+    "got": 1798592939562,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "bf5618d8-7f61-443e-b0dc-ae30f3f57a27",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592938494,
+    "got": 1798592938545,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "c11c3ddf-60d4-4298-ac04-3151d8b25720",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592939545,
+    "got": 1798592939561,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "c11c3ddf-60d4-4298-ac04-3151d8b25720",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592938540,
+    "got": 1798592938570,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "392661ea-4790-4c05-b315-728b1a4d773b",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592939571,
+    "got": 1798592939600,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "392661ea-4790-4c05-b315-728b1a4d773b",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592938580,
+    "got": 1798592938610,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "e4d0ad9b-b6eb-470b-9daa-44fc0c430f28",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592939610,
+    "got": 1798592939639,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "e4d0ad9b-b6eb-470b-9daa-44fc0c430f28",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592939514,
+    "got": 1798592939542,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "eabf27c9-da9e-4d44-95a6-baa8fd4e2b17",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592940542,
+    "got": 1798592940585,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "eabf27c9-da9e-4d44-95a6-baa8fd4e2b17",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592939541,
+    "got": 1798592939561,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "780af740-77cd-4558-9532-d4247d4b4af7",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592940561,
+    "got": 1798592940586,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "780af740-77cd-4558-9532-d4247d4b4af7",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592939561,
+    "got": 1798592939578,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "70c8a240-ff43-49df-83d7-8990219d6a08",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592940579,
+    "got": 1798592940592,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "70c8a240-ff43-49df-83d7-8990219d6a08",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592939562,
+    "got": 1798592939595,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "6e50a510-720d-4b7c-86ab-bf38d745de84",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592940595,
+    "got": 1798592940608,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "6e50a510-720d-4b7c-86ab-bf38d745de84",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592939599,
+    "got": 1798592939617,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "69c20075-1a34-4326-8aa3-8b8c9a4baf55",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592940619,
+    "got": 1798592940638,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "69c20075-1a34-4326-8aa3-8b8c9a4baf55",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592939599,
+    "got": 1798592939638,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "a0061b3b-497f-4b09-8f28-e7b1769c2edc",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592940639,
+    "got": 1798592940656,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "a0061b3b-497f-4b09-8f28-e7b1769c2edc",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592939600,
+    "got": 1798592939658,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "0188fb73-0e11-44a6-a77e-5b42b9cf9337",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592940658,
+    "got": 1798592940674,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "0188fb73-0e11-44a6-a77e-5b42b9cf9337",
+    "name": "alice"
+   }
+  },
+  {
+   "variant": "public60",
+   "first": {
+    "sent": 1798592939639,
+    "got": 1798592939664,
+    "http": 200,
+    "cache": "MISS",
+    "age": null,
+    "colo": "NRT",
+    "run": "78e3c259-c48b-4c61-b98d-b006fd31b793",
+    "name": "alice"
+   },
+   "bob": {
+    "sent": 1798592940664,
+    "got": 1798592940834,
+    "http": 200,
+    "cache": "HIT",
+    "age": "1",
+    "colo": "NRT",
+    "run": "78e3c259-c48b-4c61-b98d-b006fd31b793",
+    "name": "alice"
+   }
+  }
+ ]
+}

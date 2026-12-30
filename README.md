@@ -33,6 +33,13 @@ Workers Cache is turned on with one setting. The documentation says that a `200`
 6. No speed is measured or claimed.
 7. If a part stops halfway or a request fails, the part is repeated from new pages and the failed run is kept in the results.
 
+## Run 2 (added after run 1, before run 2)
+
+Run 1 left two gaps.
+
+- G: only 4 of 10 (default) and 7 of 10 (cross) pages were served from the cache even before the second deployment, one second after they were first opened. So the comparison in run 1 has no valid control. Run 2 waits 30 seconds after each deployment. It counts only if at least 9 of 10 pages hit before the second deployment.
+- H: no region received alice's page, although the documentation describes an upper tier shared by all data centers. Run 1 did not show that the cache works for the probes. Part J opens a page twice from the same region (carol, then dave), then once from here (bob), 5 pages for each of four regions.
+
 ## Limits
 
 One account, one day, one place for everything but part H. This says nothing about the zone cache of Cloudflare, which has its own defaults and does not store HTML by default.

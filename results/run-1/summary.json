@@ -1,0 +1,351 @@
+{
+ "A": {
+  "none": {
+   "pages": 20,
+   "bobGotAlice": 20,
+   "bobStatus": {
+    "HIT": 20
+   },
+   "visitorGotAlice": 20,
+   "aliceAgainSameRun": 20,
+   "not200": 0
+  },
+  "private": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "BYPASS": 20
+   },
+   "visitorGotAlice": 0,
+   "aliceAgainSameRun": 0,
+   "not200": 0
+  },
+  "nostore": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "BYPASS": 20
+   },
+   "visitorGotAlice": 0,
+   "aliceAgainSameRun": 0,
+   "not200": 0
+  },
+  "nocache": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "EXPIRED": 20
+   },
+   "visitorGotAlice": 0,
+   "aliceAgainSameRun": 0,
+   "not200": 0
+  },
+  "public60": {
+   "pages": 20,
+   "bobGotAlice": 20,
+   "bobStatus": {
+    "HIT": 20
+   },
+   "visitorGotAlice": 20,
+   "aliceAgainSameRun": 20,
+   "not200": 0
+  },
+  "vary": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "MISS": 20
+   },
+   "visitorGotAlice": 0,
+   "aliceAgainSameRun": 20,
+   "not200": 0
+  },
+  "setcookie": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "BYPASS": 20
+   },
+   "visitorGotAlice": 0,
+   "aliceAgainSameRun": 0,
+   "not200": 0
+  }
+ },
+ "C": {
+  "none": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "BYPASS": 20
+   },
+   "not200": 0
+  },
+  "public60": {
+   "pages": 20,
+   "bobGotAlice": 20,
+   "bobStatus": {
+    "HIT": 20
+   },
+   "not200": 0
+  }
+ },
+ "B": {
+  "nocache": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "EXPIRED": 20
+   },
+   "gapMs": [
+    299,
+    326
+   ],
+   "not200": 0
+  },
+  "max0": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "EXPIRED": 20
+   },
+   "gapMs": [
+    300,
+    491
+   ],
+   "not200": 0
+  },
+  "private": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "MISS": 20
+   },
+   "gapMs": [
+    300,
+    302
+   ],
+   "not200": 0
+  },
+  "nostore": {
+   "pages": 20,
+   "bobGotAlice": 0,
+   "bobStatus": {
+    "MISS": 20
+   },
+   "gapMs": [
+    300,
+    302
+   ],
+   "not200": 0
+  },
+  "public60": {
+   "pages": 20,
+   "bobGotAlice": 20,
+   "bobStatus": {
+    "HIT": 20
+   },
+   "gapMs": [
+    300,
+    302
+   ],
+   "not200": 0
+  }
+ },
+ "D": {
+  "pages": 20,
+  "requests": 200,
+  "wrongName": 0,
+  "innerRunsPerPage": {
+   "2": 20
+  }
+ },
+ "E": {
+  "public60": [
+   {
+    "lastOld": 53.876,
+    "firstNew": 54.39,
+    "purgeMs": null,
+    "runs": 2,
+    "requests": 145
+   },
+   {
+    "lastOld": 53.786,
+    "firstNew": 54.322,
+    "purgeMs": null,
+    "runs": 2,
+    "requests": 144
+   },
+   {
+    "lastOld": 54.066,
+    "firstNew": 54.583,
+    "purgeMs": null,
+    "runs": 2,
+    "requests": 143
+   },
+   {
+    "lastOld": 54.069,
+    "firstNew": 54.583,
+    "purgeMs": null,
+    "runs": 2,
+    "requests": 143
+   },
+   {
+    "lastOld": 53.985,
+    "firstNew": 54.544,
+    "purgeMs": null,
+    "runs": 2,
+    "requests": 145
+   }
+  ],
+  "purge": [
+   {
+    "lastOld": 0.226,
+    "firstNew": 0.396,
+    "purgeMs": 112,
+    "purge": "{\"success\":true,\"errors\":[]}",
+    "runs": 2,
+    "requests": 114
+   },
+   {
+    "lastOld": 0.228,
+    "firstNew": 0.408,
+    "purgeMs": 142,
+    "purge": "{\"success\":true,\"errors\":[]}",
+    "runs": 2,
+    "requests": 113
+   },
+   {
+    "lastOld": 0.173,
+    "firstNew": 0.338,
+    "purgeMs": 197,
+    "purge": "{\"success\":true,\"errors\":[]}",
+    "runs": 2,
+    "requests": 114
+   },
+   {
+    "lastOld": 0.173,
+    "firstNew": 0.339,
+    "purgeMs": 165,
+    "purge": "{\"success\":true,\"errors\":[]}",
+    "runs": 2,
+    "requests": 115
+   },
+   {
+    "lastOld": 0.089,
+    "firstNew": 0.256,
+    "purgeMs": 116,
+    "purge": "{\"success\":true,\"errors\":[]}",
+    "runs": 3,
+    "requests": 113
+   }
+  ]
+ },
+ "F": {
+  "shop": {
+   "requests": 200,
+   "runs": 200,
+   "errors": 0
+  },
+  "gate": {
+   "requests": 200,
+   "runs": 1,
+   "errors": 0
+  }
+ },
+ "H": {
+  "none": {
+   "enam": {
+    "colo": {
+     "ATL": 10
+    },
+    "bobGotAlice": 0,
+    "of": 10,
+    "status": {
+     "MISS": 10
+    }
+   },
+   "wnam": {
+    "colo": {
+     "DFW": 10
+    },
+    "bobGotAlice": 0,
+    "of": 10,
+    "status": {
+     "MISS": 10
+    }
+   },
+   "weur": {
+    "colo": {
+     "AMS": 10
+    },
+    "bobGotAlice": 0,
+    "of": 10,
+    "status": {
+     "MISS": 10
+    }
+   },
+   "oc": {
+    "colo": {
+     "MEL": 10
+    },
+    "bobGotAlice": 0,
+    "of": 10,
+    "status": {
+     "MISS": 10
+    }
+   }
+  },
+  "private": {
+   "enam": {
+    "colo": {
+     "ATL": 10
+    },
+    "bobGotAlice": 0,
+    "of": 10,
+    "status": {
+     "BYPASS": 10
+    }
+   },
+   "wnam": {
+    "colo": {
+     "DFW": 10
+    },
+    "bobGotAlice": 0,
+    "of": 10,
+    "status": {
+     "BYPASS": 10
+    }
+   },
+   "weur": {
+    "colo": {
+     "AMS": 10
+    },
+    "bobGotAlice": 0,
+    "of": 10,
+    "status": {
+     "BYPASS": 10
+    }
+   },
+   "oc": {
+    "colo": {
+     "MEL": 10
+    },
+    "bobGotAlice": 0,
+    "of": 10,
+    "status": {
+     "BYPASS": 10
+    }
+   }
+  }
+ },
+ "I": {
+  "pages": 10,
+  "still404": 10,
+  "before": {
+   "404": 10
+  },
+  "status": {
+   "HIT": 10
+  }
+ }
+}
